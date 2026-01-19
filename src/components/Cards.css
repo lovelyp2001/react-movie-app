@@ -1,0 +1,54 @@
+.home-container {
+  display: flex;               
+  justify-content: center;      
+  align-items: center;         
+  gap: 20px;                   
+  flex-wrap: wrap;             
+  background-image: url('https://path-to-your-bg-image.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 20px;                
+}
+
+.single-card {
+  width: 300px;
+  height: 400px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+
+.single-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+
+.card-image {
+  height: 300px;
+  object-fit: cover;
+}
+
+
+.card-title {
+  color: #b30000;     
+  font-weight: 800;   
+  font-size: 18px;
+  text-align: center;
+}
+
+
+.single-card .card-title {
+  color: #b30000 !important;
+  font-weight: 800 !important;
+  font-size: 20px;
+  text-align: center;
+}
+   
+
+.modal-open {
+  overflow: hidden;
+}

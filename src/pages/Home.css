@@ -1,0 +1,98 @@
+/* 🔥 GLOBAL FIX */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* background */
+.home-bg {
+  width: 100vw;
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* content */
+.home-content {
+  width: 100%;
+  padding: 40px 30px;   /* left/right controlled */
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* heading */
+.home-content h1 {
+  font-size: 48px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* dropdown section */
+.year-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* dropdown styling */
+.year-dropdown-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.year-label {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+}
+
+.year-toggle {
+  width: 90px;
+}
+
+
+.movie-layout {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  gap: 40px;
+  margin-top: 40px;
+  width: 100%;
+}
+
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+
+
+.movie-title {
+  margin-top: 12px;
+  color: rgb(239, 229, 229);
+  font-size: 50px;
+  font-weight: 600;
+  text-align: center;
+}
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
