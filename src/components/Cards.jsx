@@ -38,7 +38,7 @@ console.log(Props.data.year,"<=========")
 
   return (
     <>
-   <h1>hello {Props.data.year}</h1>
+  
       <div className="home-container">
         {movies.length > 0 ? (
           movies.map((movie, index) => {
